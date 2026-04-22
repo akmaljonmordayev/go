@@ -78,3 +78,14 @@ func testSwitch3() {
 		fmt.Println("TypeScript")
 	}
 }
+
+
+var userChoice string = "uch"
+// switch userChoice {
+// case "bir":
+// 	fmt.Println("C#")
+// case "ikki", "uch":
+// 	fmt.Println("Go")
+// case "to'rt", "besh", "olti":
+// 	fmt.Println("TypeScript")
+// }
